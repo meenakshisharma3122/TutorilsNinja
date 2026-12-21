@@ -1,0 +1,4 @@
+﻿testCase,email,password,expectedResult
+Valid Login,meenakshi.sharma@gmail.com,12345,success
+Invalid Email and Password,invalid@gmail.com,Wrong@123,failure
+Both Fields Empty,,,empty
