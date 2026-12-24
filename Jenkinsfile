@@ -4,7 +4,7 @@ pipeline {
    environment {
     BASE_URL = 'https://www.saucedemo.com'
     SAUCE_USERNAME = 'standard_user'
-    SAUCE_PASSWORD = credentials('sauce-password')
+    SAUCE_PASSWORD = credentials('Password')
 }
 
     stages {
