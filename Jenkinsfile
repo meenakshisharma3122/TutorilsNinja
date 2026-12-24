@@ -2,9 +2,9 @@ pipeline {
     agent any
 
    environment {
-    BASE_URL = 'https://www.saucedemo.com'
-    SAUCE_USERNAME = 'standard_user'
-    SAUCE_PASSWORD = credentials('Password')
+    BASE_URL = 'https://tutorialsninja.com/demo/'
+    LOGIN_EMAIL = 'meenakshi.sharma@gmail.com'
+    LOGIN_PASSWORD = credentials('Password')
 }
 
     stages {
